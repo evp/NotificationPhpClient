@@ -41,7 +41,8 @@ if you prefer.
 
 You can customize the parameters and services by providing optional array parameter when creating `Evp_Notification_Container`.
 
-Each time when callback is parsed and signature is checked, public key is requested from webtopay.com server. To cache
+Each time when callback is parsed and signature is checked, public key is requested over HTTPS from
+`https://www.paysera.com/download/public.key`. To cache
 public key, provide parameter `cache.filePath` to container. For example:
 
 ```php
@@ -53,7 +54,7 @@ $container = new Evp_Notification_Container(array(
 Be aware that this file *must* be in a safe place that no other script or third party could overwrite it. Otherwise
 security can be breached by replacing the public key.
 If there is no cache available, file is not readable or sign is invalid with cached key, public key will be downloaded
-from webtopay.com and saved to cache.
+from paysera.com and saved to cache.
 
 
 Notification API requires that response code would be 200 and content would start with "OK". Library does not provide
