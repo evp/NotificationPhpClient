@@ -29,7 +29,7 @@ class Evp_Notification_Container
             'cache.filePath' => null,         // provide file path to cache file if you want to use cache for public key
             'webClient.useSocket' => false,   // if you want to force using sockets, pass true (curl is used if available)
             'webClient.timeout' => 15,        // timeout for web client
-            'publicKey.uri' => 'http://downloads.webtopay.com/download/public.key',
+            'publicKey.uri' => 'https://www.paysera.com/download/public.key',
 
                                                     // services; if null is provided, default one is created
             'requestParser' => null,
